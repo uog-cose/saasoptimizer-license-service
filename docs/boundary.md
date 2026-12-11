@@ -8,6 +8,7 @@ The service is kept independent from Server business code. Server calls the
 provider-neutral protocol through `license-adapter`; the service does not
 import Server managers or persistence repositories.
 
-The default state is process-local and isolated. A later issue may add a
-durable production License Service, but that work must not silently change this
-development service into a production authority.
+The default state is process-local and isolated. The current internal-beta
+License authority is the Server-owned PostgreSQL registry. Any future
+standalone production License Server requires a separate product decision and
+must not silently change this fixture's scope or behavior.
