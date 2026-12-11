@@ -4,11 +4,20 @@ This repository provides a deterministic, standalone License Service for
 development and CI. It implements the versioned v1 HTTP/JSON contract consumed
 by the Server-side remote license Provider.
 
+The production-beta License authority is the Server-owned PostgreSQL registry;
+the versioned Server bundle does not include this fixture. See the [License
+architecture](https://github.com/uog-cose/saasoptimizer-docs-architecture/blob/dev/modules/license.md)
+and [administrator guide](https://github.com/uog-cose/saasoptimizer-docs-architecture/blob/dev/guides/admin/operate-server.en.md)
+for the active beta workflow.
+
 It supports controlled allow, deny, expiry, revocation, quota, outage, delay,
 and protocol-compatibility scenarios. It is not a production License Server
 and must never receive production license keys or customer data.
 
 ## Current boundary
+
+The following remote-provider path is used only when a development or CI
+deployment explicitly selects the remote License provider:
 
 ```text
 Server -> license-adapter Remote Provider -> license-service
