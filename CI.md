@@ -1,6 +1,6 @@
 # Component CI
 
-The GitHub Actions workflow is `.github/workflows/ci.yml`. It runs for pull requests and pushes to development branches. Go checks use Go 1.26.3; Python checks use Python 3.11.
+The GitHub Actions workflow is `.github/workflows/ci.yml`. It runs for pull requests and pushes to `dev` or `main`. It runs Go formatting, build, and test checks with Go 1.26.3. There is no Python test job.
 
 ## Run locally
 
